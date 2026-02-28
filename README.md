@@ -1,34 +1,50 @@
-# ScamShield 🔒
+# 🔒 ScamShield – URL Risk Detection System
 
-ScamShield is a web-based URL risk detection tool built using:
+ScamShield is a full-stack web application that analyzes URLs and assigns a risk score based on rule-based scam detection logic.
 
-- React (Frontend)
-- Node.js + Express (Backend)
-
-## Features
-- Analyze URL risk score
-- Rule-based scam detection
-- Scan history display
-
-## Tech Stack
-Frontend: React + Vite  
-Backend: Express.js  
-API Communication: Axios  
-
-## How to Run
-
-### Backend
-cd server  
-node server.js  
-
-### Frontend
-cd client  
-npm install  
-npm run dev  
-
-Server runs on: http://localhost:5000  
-Frontend runs on: http://localhost:5173  
+Built as a security-focused web application project using modern web technologies.
 
 ---
 
-Built by Archana 🚀
+## 🚀 Features
+
+- 🔍 URL Risk Analysis
+- 📊 Dynamic Risk Score Generation
+- 🧠 Rule-based Scam Detection Engine
+- 📝 Scan History Tracking
+- ⚡ Real-time Frontend ↔ Backend Communication
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React (Vite)
+- Axios
+- CSS
+
+### Backend
+- Node.js
+- Express.js
+- CORS Middleware
+
+---
+
+## 🧠 Scam Detection Logic
+
+The backend evaluates URLs based on:
+
+- Presence of suspicious keywords (login, verify, bank, etc.)
+- IP address usage instead of domain
+- URL length analysis
+
+Risk score is calculated dynamically (0–100).
+
+---
+
+## ⚙️ How To Run Locally
+
+### 1️⃣ Clone Repository
+```bash
+git clone https://github.com/Archupola/scamshield.git
+cd scamshield
